@@ -4,6 +4,9 @@ from tensorflow.keras.datasets import mnist
 ###only importing tensor flow to get the DATASET ONLY,This prevents me from installing the MNIST dataset on everydevice i use(which is time consuming)
 
 
+
+##THIS WAS PART OF MY OTHER PROJECT CALLED STOCKANALYSIS TOOL SO IF YOU WOULD LIKE TO SEE THE ADVANCEMENTS OF THE CODE WITH TIME PLEASE SWTICH TO THAT AND CHECK THE HISTORY OF THE "check stock.py file"
+##extremely for any inconvenience
 (x_train, y_train), (x_test, y_test) = mnist.load_data()
 
 
