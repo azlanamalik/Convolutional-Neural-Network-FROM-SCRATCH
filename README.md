@@ -1,0 +1,2 @@
+this project was originally meant to be part of my forecasting stock project for a company but during development i realised that implimenting via tensorflow would be much more efficient (who would of guessed).
+Nontheless i decided to quickly finish it off (with a good level of accuracy) and push this to my github as it is a neural network FROM SCRATCH.If you would require to see the github updates you may go to my other stock analysis tool to see the updates to my code with time.
