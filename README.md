@@ -1,2 +1,3 @@
-this project was originally meant to be part of my forecasting stock project for a company but during development i realised that implimenting via tensorflow would be much more efficient (who would of guessed).
-Nontheless i decided to quickly finish it off (with a good level of accuracy) and push this to my github as it is a neural network FROM SCRATCH.If you would require to see the github updates you may go to my other stock analysis tool to see the updates to my code with time.
+this project was originally meant to be part of my forecasting stock project for a company but during development i realised that i faced a huge bottleneck of speed.Hence realising that implimenting via tensorflow would be much more efficient (who would of guessed) as its a wrapper for C++.
+
+Nontheless i decided to quickly finish it off (with a good level of accuracy) and push this to this github as it this project marks a huge goal of creating my first neural network with just pure maths.If you  require to see the github updates you may go to my other stock analysis tool to see the updates to my code with time.
